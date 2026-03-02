@@ -1,0 +1,44 @@
+2026-02-27T06:19:24.085Z [INFO]: POST /api/auth/login
+2026-02-27T06:19:24.260Z [ERROR]: Invalid credentials
+2026-02-27T06:31:32.766Z [INFO]: POST /api/auth/login
+2026-02-27T06:33:25.983Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:33:25.984Z [ERROR]: Refresh token required
+2026-02-27T06:34:10.412Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:34:10.412Z [ERROR]: Refresh token required
+2026-02-27T06:36:32.701Z [INFO]: POST /api/auth/register
+2026-02-27T06:36:47.698Z [INFO]: POST /api/auth/login
+2026-02-27T06:37:00.298Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:37:00.298Z [ERROR]: Refresh token required
+2026-02-27T06:37:17.325Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:37:17.329Z [ERROR]: User is not defined
+2026-02-27T06:37:37.787Z [INFO]: POST /api/auth/login
+2026-02-27T06:37:51.451Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:37:51.453Z [ERROR]: User is not defined
+2026-02-27T06:39:32.940Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:39:32.945Z [ERROR]: Cannot access 'user' before initialization
+2026-02-27T06:47:51.917Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:53:30.822Z [INFO]: POST /api/auth/register
+2026-02-27T06:54:42.591Z [INFO]: POST /api/auth/register
+2026-02-27T06:55:10.235Z [INFO]: POST /api/auth/login
+2026-02-27T06:55:58.262Z [INFO]: POST /api/auth/refresh
+2026-02-27T06:58:24.758Z [INFO]: POST /api/auth/login
+2026-02-27T06:58:24.918Z [ERROR]: Invalid credentials
+2026-02-27T06:59:36.933Z [INFO]: POST /api/auth/login
+2026-02-27T06:59:42.000Z [INFO]: POST /api/auth/login
+2026-02-27T07:01:15.139Z [INFO]: GET /api/user/me
+2026-02-27T07:03:38.561Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:41.907Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:42.873Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:43.773Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:44.602Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:45.384Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:46.258Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:47.051Z [INFO]: POST /api/ai/generate
+2026-02-27T07:03:47.914Z [INFO]: POST /api/ai/generate
+2026-02-27T07:05:17.663Z [INFO]: POST /api/ai/generate
+2026-02-27T07:05:19.908Z [INFO]: POST /api/ai/generate
+2026-02-27T07:05:38.227Z [INFO]: POST /api/ai/generate
+2026-02-27T07:07:00.302Z [INFO]: POST /api/auth/register
+2026-02-27T07:07:10.557Z [INFO]: POST /api/auth/login
+2026-02-27T07:07:29.715Z [INFO]: POST /api/ai/generate
+2026-03-02T11:41:28.418Z [INFO]: POST /api/auth/login
