@@ -36,7 +36,7 @@ const refresh = asyncHandler(async (req, res) => {
 
   const decoded = jwt.verify(refreshToken, process.env.JWT_SECRET);
 
-  const foundUser = await User.findById(decoded.id);
+  const foundUser = await User.findByPk(decoded.id);
   if (!foundUser) {
     throw new Error("User not found");
   }

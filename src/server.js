@@ -1,7 +1,8 @@
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
-const connectDB = require("./config/db")
+const { connectDB } = require("./config/database");
+const { sequelize } = require("./config/database");
 
 const authRoutes = require("./routes/authRoutes");
 const userRoutes = require("./routes/userRoutes");
@@ -27,6 +28,7 @@ app.get("/health", (req, res) => {
 
 const port = process.env.PORT || 5000;
 connectDB();
+sequelize.sync();
 
 app.listen(port, () => {
     console.log(`Server is running on port ${port}`);

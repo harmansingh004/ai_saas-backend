@@ -42,3 +42,5 @@
 2026-02-27T07:07:10.557Z [INFO]: POST /api/auth/login
 2026-02-27T07:07:29.715Z [INFO]: POST /api/ai/generate
 2026-03-02T11:41:28.418Z [INFO]: POST /api/auth/login
+2026-03-05T07:08:57.546Z [INFO]: POST /api/auth/register
+2026-03-05T07:10:43.521Z [INFO]: POST /api/auth/login
